@@ -13,13 +13,7 @@ A pure **MySQL 8.0+ Data Analytics project** analyzing **Telco Customer Churn** 
   - **Q5**: Value-Added Services (`TechSupport` & `OnlineSecurity`) Impact
   - **Q6**: Top 15 High-Value Retained Customers at Elevated Risk (`DENSE_RANK() OVER`)
   - **Q7**: Add-on Service Stickiness (0–7 Add-ons)
-- `screenshots/` — MySQL Workbench execution output.
 
-## 3. Screenshots
-
-### Database Setup, Data Load & View Creation (MySQL Workbench)
-![MySQL Workbench Execution Output](screenshots/01_mysql_execution.jpg)
-
-## 4. How to Run (MySQL Workbench 8.0+)
+## 3. How to Run (MySQL Workbench 8.0+)
 1. Open `01_database_setup_and_load.sql` in **MySQL Workbench** and press `Ctrl + Shift + Enter` (Execute All) to create `telco_churn_db`, load the 30 customer records, clean `TotalCharges`, and build indexes and views.
 2. Open `02_exploratory_analysis.sql` and press `Ctrl + Shift + Enter` to view the Result Grid outputs for queries **Q1–Q7**.
